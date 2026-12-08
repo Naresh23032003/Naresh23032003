@@ -2,9 +2,9 @@
 
 <img src="assets/hero.svg" width="100%" alt="Naresh R. I build AI that runs where the data lives, and makes it prove what it did.">
 
-**Forward Deployed Engineer at VaultStack AI** · ex-Accenture · IIT Madras · BITS Pilani · India
+**AI Engineer at Pixie Services USA** · ex-VaultStack AI, Accenture · IIT Madras · BITS Pilani · India
 
-<a href="https://naresh-ai.com">naresh-ai.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/naresh23">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:rnaresh23032003@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://naresh-ai.com/resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0000-0735-2066">ORCID</a>
+<a href="https://naresh-ai.com">naresh-ai.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/naresh23">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:rnaresh23032003r@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://naresh-ai.com/resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://naresh-ai.com/research/cv.pdf">Research CV</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0000-0735-2066">ORCID</a>
 
 </div>
 
@@ -12,15 +12,15 @@
 
 Agents that reason freely but can only act through a typed catalog and a policy gate. Local models that do the default work on a consumer GPU. Logs you can recompute instead of just read. That's the thread through everything below, and every number on this page points at a file you can check.
 
-> **In short:** applied AI engineer and researcher, shipping AI full-time since 2025 at Accenture and VaultStack AI. Four peer-reviewed papers and a solo working paper. Six solo systems below, each with tests or evals you can run.
+> **In short:** applied AI engineer and researcher, shipping AI full-time since 2025 at Accenture, VaultStack AI and now Pixie Services USA, where I lead engineering on a Microsoft 365 agent for executives. Two sole-author papers under review, a Springer Nature chapter, and six solo systems below, each with tests or evals you can run. The whole story, with every claim checkable, is on [naresh-ai.com](https://naresh-ai.com).
 
 <br>
 
 ## Right now
 
-<img src="assets/now.svg" width="100%" alt="What I am working on now: AEGIS and Nikki active; mcp-approval-gateway being built; IDR crypto-premium paper being written; product-factory-skills and the churn ML system shipped">
+<img src="assets/now.svg" width="100%" alt="What I am working on now: lead engineer on a Microsoft 365 agent at Pixie Services USA; AEGIS active; mcp-approval-gateway being built; parallel-search preprint and IDR crypto-premium paper under review; product-factory-skills shipped">
 
-<sub>[AEGIS](https://github.com/Naresh23032003/AEGIS) · [Nikki](https://github.com/Naresh23032003/Nikki-AI-Companion) · [mcp-approval-gateway](https://github.com/Naresh23032003/mcp-approval-gateway) · [IDR paper](https://github.com/Naresh23032003/idr-stablecoin-fx-basis) · [product-factory-skills](https://github.com/Naresh23032003/product-factory-skills) · [Churn ML](https://github.com/Naresh23032003/MLME)</sub>
+<sub>Pixie work is under NDA · [AEGIS](https://github.com/Naresh23032003/AEGIS) · [mcp-approval-gateway](https://github.com/Naresh23032003/mcp-approval-gateway) · [preprint](https://doi.org/10.21203/rs.3.rs-11884800/v1) and [code](https://github.com/Naresh23032003/PC-MALNS) · [IDR paper](https://github.com/Naresh23032003/idr-stablecoin-fx-basis) · [product-factory-skills](https://github.com/Naresh23032003/product-factory-skills)</sub>
 
 <br>
 
@@ -127,7 +127,7 @@ Eight `SKILL.md` skills that take a product from idea to launch: pain mining, id
 
 Anyone can claim quality. These are numbers, and each one lives in a file.
 
-<p align="center"><img src="assets/receipt.svg" width="400" alt="Receipts. Nikki evals 91 of 91; Nikki VRAM budget 6 GB; RVC latency 2000 to 300 ms per chunk; AEGIS MTTR 21 to 136 s; AEGIS cost up to $0.003 per incident; prompt-leak ablation 0.8 to 0.0; trace queries used 0 of 29; churn p95 latency 1.66 ms; churn test suite 124"></p>
+<p align="center"><img src="assets/receipt.svg" width="400" alt="Receipts. Nikki evals 91 of 91; Nikki VRAM budget 6 GB; RVC latency 2000 to 300 ms per chunk; AEGIS MTTR 21 to 136 s on an earlier model set; AEGIS cost up to $0.003 per incident on an earlier model set; prompt-leak ablation 0.8 to 0.0; trace queries used 0 of 29; churn p95 latency 1.66 ms; churn test suite 124"></p>
 
 <details>
 <summary><b>Where to check each line</b></summary>
@@ -137,7 +137,7 @@ Anyone can claim quality. These are numbers, and each one lives in a file.
 | Line | Where |
 |:--|:--|
 | Nikki evals, VRAM budget, RVC latency | `tests/run_evals.py`, `config.yaml`, [Nikki README](https://github.com/Naresh23032003/Nikki-AI-Companion#benchmarks-and-evals) |
-| AEGIS MTTR and cost per incident | `docs/reports/PHASE_6_REPORT.md` |
+| AEGIS MTTR and cost per incident | `docs/reports/PHASE_6_REPORT.md`, measured on gpt-oss and Qwen models; the AEGIS README notes they don't reproduce on the current model |
 | Prompt-leak ablation, trace queries | Phase 12 and 13 reports, `FINAL_VERIFICATION.md` |
 | Churn latency and tests | `artifacts/benchmarks/`, `make test` |
 
@@ -153,13 +153,12 @@ I run the engineering repos like experiments: a fixed eval set, an ablation, and
 
 | | Paper | Where |
 |:--|:--|:--|
-| 2026 | Where does the Indonesian cryptocurrency premium come from? *Sole author, working paper* | [replication package](https://github.com/Naresh23032003/idr-stablecoin-fx-basis) |
-| 2025 | GenAI-Driven Intelligent Email Ticketing for Sentiment-Aware Customer Support | ICACECS 2025, Springer Nature · [code](https://github.com/Naresh23032003/GenAI-Driven-Intelligent-Email-Ticketing) |
-| 2025 | Automated Assessment of Fruit Quality Using Transfer Learning and MobileNetV2 | IJRASET 13(IV) · [DOI](https://doi.org/10.22214/ijraset.2025.68187) |
-| 2025 | Enhancing Sentiment Analysis on Amazon Reviews Using Ensemble Learning Models | IJIRT 11(8) · [paper](https://ijirt.org/Article?manuscript=172458) |
+| 2026 | Portfolio Conflict Resolution in Concurrent Multi-Agent Large Neighborhood Search for Coupled Multiple-Choice Allocation. *Sole author, under review at the Journal of Heuristics* | [preprint](https://doi.org/10.21203/rs.3.rs-11884800/v1) · [code and data](https://github.com/Naresh23032003/PC-MALNS) |
+| 2026 | Where does the Indonesian cryptocurrency premium come from? *Sole author, under review at Asia-Pacific Financial Markets* | [replication package](https://github.com/Naresh23032003/idr-stablecoin-fx-basis) |
+| 2025 | GenAI-Driven Intelligent Email Ticketing for Sentiment-Aware Customer Support | ICACECS 2025, Springer Nature · [DOI](https://doi.org/10.1007/978-3-032-22114-8_29) · [code](https://github.com/Naresh23032003/GenAI-Driven-Intelligent-Email-Ticketing) |
 | 2024 | Optimizing Delivery Operations in Dynamic Urban Environments | Society of Operations Management, XXVII Annual Conference |
 
-<sub>Full record on [ORCID](https://orcid.org/0009-0000-0735-2066). The papers before 2026 are collaborative, with authors as printed on each record. Every repository on this page is solo.</sub>
+<sub>Earlier student papers: [fruit quality with MobileNetV2](https://doi.org/10.22214/ijraset.2025.68187) (IJRASET 2025) and [ensemble sentiment analysis](https://ijirt.org/Article?manuscript=172458) (IJIRT 2025). Full record on [ORCID](https://orcid.org/0009-0000-0735-2066). Papers before 2026 are collaborative, with authors as printed on each record. Every repository on this page is solo.</sub>
 
 <details>
 <summary><b>Questions I'm working on now</b></summary>
@@ -168,6 +167,7 @@ I run the engineering repos like experiments: a fixed eval set, an ablation, and
 
 - **Does a diagnosis agent actually read the evidence?** Four of five AEGIS diagnoses answered on turn one with no tool call at all. That's a finding about tool-use incentives, not a bug in the tool.
 - **When is a better model not worth promoting?** The churn candidate beats the baseline by 0.0006 ROC AUC but loses on calibration and top-decile precision. A promotion gate should demand a material gain, not just a positive one.
+- **How should parallel search agents share capacity?** In my preprint, portfolio coordination finishes ahead of serial commit on 55 of 60 instances under equal search work, and still loses to an exact MILP solver on classical instances. Both results are in the paper.
 - **Can retrieval learn to say no?** In air-gapped compliance RAG, a verifier traces every figure back to its source or abstains, so abstention becomes something you can measure instead of a failure.
 - **Where does a crypto premium come from?** Splitting the Indodax bitcoin premium over JISDOR into a crypto leg and a USDT/IDR stablecoin–FX leg, 2021–2026, on 616k five-minute bars.
 
@@ -177,14 +177,15 @@ I run the engineering repos like experiments: a fixed eval set, an ablation, and
 
 ## The path
 
-<img src="assets/path.svg" width="100%" alt="Career path: internships at Royal Enfield, Tecnod8 and Razorpay; TVS Electronics ML intern May 2024; Razorpay product development intern July 2024; Accenture AI decision science analyst January 2025; VaultStack AI forward deployed engineer since June 2026">
+<img src="assets/path.svg" width="100%" alt="Career path: internships at Royal Enfield, Tecnod8 and Razorpay; TVS Electronics ML intern May 2024; Razorpay product development intern July 2024; Accenture AI decision science analyst January 2025; VaultStack AI forward deployed engineer June 2026; Pixie Services USA AI engineer since October 2026">
 
 <details>
 <summary><b>What I did in each role</b></summary>
 
 <br>
 
-- **VaultStack AI · Forward Deployed Engineer · Jun 2026 – now.** Air-gapped RAG for financial compliance due diligence, running fully offline on self-hosted models: hybrid dense and sparse retrieval, Docling table extraction, BGE-M3 with cross-encoder re-ranking, and a verifier that traces every figure to its source or abstains.
+- **Pixie Services USA · AI Engineer (Contract) · Oct 2026 – now.** Engagement for a global life-sciences company. Lead engineer on an AI "virtual employee" for senior executives inside Microsoft 365: it chats in Teams, joins and speaks in calls and meetings, handles email and calendars, builds and presents decks, and connects to Jira through MCP, with per-person memory, permissions and cost controls.
+- **VaultStack AI · Forward Deployed Engineer · Jun – Oct 2026.** Air-gapped RAG for financial compliance due diligence, running fully offline on self-hosted models: hybrid dense and sparse retrieval, Docling table extraction, BGE-M3 with cross-encoder re-ranking, and a verifier that traces every figure to its source or abstains. Live at the client; the evaluation harness was adopted by other VaultStack projects.
 - **Accenture · AI Decision Science Analyst · Jan 2025 – Apr 2026.** A multi-agent decision platform for production planning, MILP supply-chain tooling with CPLEX and Gurobi behind Django and React, Databricks and Azure Data Factory pipeline fixes, and customer segmentation in production.
 - **Razorpay · Product Development Intern · Jul – Oct 2024.** Automated personalised PDF reports for 200+ merchants with A/B testing, and an admin dashboard feature that saved about four hours of manual work per merchant.
 - **TVS Electronics · ML Intern · May – Jul 2024.** RAG over service data on AWS Bedrock with Llama 3, plus an NLP cleaning pipeline and a Streamlit prototype.
@@ -192,7 +193,7 @@ I run the engineering repos like experiments: a fixed eval set, an ablation, and
 
 </details>
 
-<sub>M.Sc Data Science & AI, BITS Pilani · B.Tech + MBA dual degree, IIT Madras · AWS Certified AI and Cloud Practitioner · [full résumé](https://naresh-ai.com/resume.pdf)</sub>
+<sub>M.Sc Data Science & AI (part-time), BITS Pilani · B.Tech + MBA dual degree, IIT Madras · AWS Certified AI and Cloud Practitioner · IBM Quantum Computing Challenge 2024 · [résumé](https://naresh-ai.com/resume.pdf) · [research CV](https://naresh-ai.com/research/cv.pdf)</sub>
 
 <br>
 
@@ -210,4 +211,4 @@ I run the engineering repos like experiments: a fixed eval set, an ablation, and
 
 If you're putting an agent anywhere near production systems, building retrieval that must not invent numbers, or shipping a model that needs a real promotion gate, I've done each of those and I'm glad to compare notes.
 
-**[rnaresh23032003@gmail.com](mailto:rnaresh23032003@gmail.com)** · [LinkedIn](https://linkedin.com/in/naresh23) · [naresh-ai.com](https://naresh-ai.com)
+**[rnaresh23032003r@gmail.com](mailto:rnaresh23032003r@gmail.com)** · [LinkedIn](https://linkedin.com/in/naresh23) · [naresh-ai.com](https://naresh-ai.com)

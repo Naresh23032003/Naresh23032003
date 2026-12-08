@@ -30,7 +30,7 @@ INK = "#E6EDF3"
 MUTED = "#8B949E"
 DIM = "#4B5563"
 
-UPDATED = "nov 2026"
+UPDATED = "dec 2026"
 
 # --------------------------------------------------------------------------
 # Content
@@ -38,12 +38,12 @@ UPDATED = "nov 2026"
 
 STATUS = [
     # (glyph, name, state, colour, note)
+    ("●", "Pixie Services USA", "active", "#34D399", "lead engineer · M365 agent for executives"),
     ("●", "AEGIS", "active", "#34D399", "self-healing incident ops, signed approvals"),
-    ("●", "Nikki AI Companion", "active", "#34D399", "offline companion on a 6 GB GPU"),
     ("◐", "mcp-approval-gateway", "building", "#F59E0B", "every agent write waits for your OK"),
-    ("◐", "IDR crypto-premium paper", "writing", "#F59E0B", "stablecoin–FX basis, open replication"),
+    ("◑", "Parallel-search preprint", "in review", "#22D3EE", "Journal of Heuristics · sole author"),
+    ("◑", "IDR crypto-premium paper", "in review", "#22D3EE", "Asia-Pacific Fin. Markets · sole author"),
     ("✓", "product-factory-skills", "shipped", "#818CF8", "8 agent skills, Claude Code plugin"),
-    ("✓", "Churn ML system", "shipped", "#818CF8", "promotion gate, rollback, drift checks"),
 ]
 
 CARDS = [
@@ -95,8 +95,8 @@ RECEIPT = [
     ("Nikki evals, no model", "91 / 91"),
     ("Nikki VRAM budget", "6 GB"),
     ("RVC latency / chunk", "2000→300 ms"),
-    ("AEGIS MTTR", "21–136 s"),
-    ("AEGIS cost / incident", "≤ $0.003"),
+    ("AEGIS MTTR (old models)", "21–136 s"),
+    ("AEGIS cost (old models)", "≤ $0.003"),
     ("Prompt-leak ablation", "0.8 → 0.0"),
     ("Trace queries used", "0 / 29"),
     ("Churn p95 latency", "1.66 ms"),
@@ -109,7 +109,8 @@ TIMELINE = [
     ("may 2024", "TVS Electronics", "ML intern · RAG on Bedrock", False),
     ("jul 2024", "Razorpay", "Product development intern", False),
     ("jan 2025", "Accenture", "AI decision science analyst", False),
-    ("jun 2026", "VaultStack AI", "Forward deployed engineer", True),
+    ("jun 2026", "VaultStack AI", "Forward deployed engineer", False),
+    ("oct 2026", "Pixie Services USA", "AI engineer (contract)", True),
 ]
 
 # --------------------------------------------------------------------------
